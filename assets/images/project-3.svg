@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#ff6900" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ff6900" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6900"/>
+      <stop offset="100%" stop-color="#b84200"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#101010"/>
+  <rect width="800" height="500" fill="url(#glow3)"/>
+  <!-- Secondary Phone Left -->
+  <rect x="148" y="88" width="210" height="354" rx="28" fill="#171717" stroke="#2f2f34" stroke-width="2"/>
+  <rect x="168" y="114" width="170" height="302" rx="18" fill="#121212"/>
+  <rect x="184" y="136" width="86" height="10" rx="5" fill="#e5e5ea"/>
+  <rect x="184" y="158" width="138" height="72" rx="12" fill="#1d1d1f" stroke="#2c2c30" stroke-width="1"/>
+  <rect x="200" y="176" width="54" height="8" rx="4" fill="#8e8e93"/>
+  <rect x="200" y="194" width="90" height="16" rx="5" fill="#ffffff"/>
+  <rect x="184" y="246" width="138" height="44" rx="10" fill="#1b1b1d"/>
+  <circle cx="204" cy="268" r="10" fill="#ff6900" fill-opacity="0.22"/>
+  <rect x="224" y="262" width="64" height="8" rx="4" fill="#d1d1d6"/>
+  <rect x="184" y="302" width="138" height="44" rx="10" fill="#1b1b1d"/>
+  <circle cx="204" cy="324" r="10" fill="#ff6900" fill-opacity="0.22"/>
+  <rect x="224" y="318" width="76" height="8" rx="4" fill="#d1d1d6"/>
+  <!-- Primary Phone Center-Right -->
+  <rect x="336" y="42" width="236" height="416" rx="34" fill="#1c1c1e" stroke="#ff6900" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="352" y="58" width="204" height="384" rx="24" fill="#111111"/>
+  <rect x="424" y="68" width="60" height="10" rx="5" fill="#262629"/>
+  <!-- Orange Wallet Card -->
+  <rect x="370" y="96" width="168" height="102" rx="16" fill="url(#card3)"/>
+  <rect x="386" y="114" width="54" height="8" rx="4" fill="#ffffff" fill-opacity="0.75"/>
+  <rect x="386" y="136" width="96" height="18" rx="5" fill="#ffffff"/>
+  <circle cx="508" cy="172" r="10" fill="#ffffff" fill-opacity="0.35"/>
+  <circle cx="496" cy="172" r="10" fill="#ffffff" fill-opacity="0.55"/>
+  <!-- Quick Action Circles -->
+  <circle cx="396" cy="228" r="18" fill="#1e1e20" stroke="#2f2f34" stroke-width="1"/>
+  <circle cx="454" cy="228" r="18" fill="#1e1e20" stroke="#2f2f34" stroke-width="1"/>
+  <circle cx="512" cy="228" r="18" fill="#ff6900"/>
+  <path d="M512 220v16M504 228h16" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Transactions -->
+  <rect x="370" y="268" width="84" height="8" rx="4" fill="#98989d"/>
+  <rect x="370" y="290" width="168" height="44" rx="12" fill="#1a1a1c"/>
+  <circle cx="392" cy="312" r="11" fill="#ff6900" fill-opacity="0.22"/>
+  <rect x="412" y="304" width="66" height="8" rx="4" fill="#ffffff"/>
+  <rect x="412" y="318" width="42" height="6" rx="3" fill="#7c7c82"/>
+  <rect x="494" y="308" width="32" height="8" rx="4" fill="#ff6900"/>
+  <rect x="370" y="346" width="168" height="44" rx="12" fill="#1a1a1c"/>
+  <circle cx="392" cy="368" r="11" fill="#27c93f" fill-opacity="0.22"/>
+  <rect x="412" y="360" width="76" height="8" rx="4" fill="#ffffff"/>
+  <rect x="412" y="374" width="48" height="6" rx="3" fill="#7c7c82"/>
+  <rect x="494" y="364" width="32" height="8" rx="4" fill="#27c93f"/>
+  <!-- Bottom bar -->
+  <rect x="418" y="422" width="72" height="5" rx="2.5" fill="#48484a"/>
+  <text x="738" y="468" text-anchor="end" font-family="Inter, sans-serif" font-size="11" fill="#6e6e73">TEMPLATE PREVIEW 03</text>
+</svg>

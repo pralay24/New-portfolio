@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#111111"/>
+  <rect x="44" y="34" width="712" height="432" rx="16" fill="#171717" stroke="#2c2c2c" stroke-width="1.5"/>
+  <!-- Header -->
+  <rect x="88" y="64" width="180" height="14" rx="7" fill="#ffffff"/>
+  <rect x="310" y="66" width="180" height="10" rx="5" fill="#7c7c82"/>
+  <rect x="614" y="58" width="98" height="26" rx="13" fill="#ff6900"/>
+  <!-- Centered headline -->
+  <rect x="240" y="106" width="320" height="20" rx="6" fill="#ffffff"/>
+  <rect x="290" y="136" width="220" height="10" rx="5" fill="#8e8e93"/>
+  <!-- 3 Pricing / Feature Columns -->
+  <rect x="88" y="176" width="194" height="248" rx="14" fill="#1f1f1f" stroke="#2f2f33" stroke-width="1.5"/>
+  <rect x="112" y="202" width="74" height="10" rx="5" fill="#a1a1a6"/>
+  <rect x="112" y="226" width="86" height="24" rx="6" fill="#ffffff"/>
+  <rect x="112" y="274" width="140" height="8" rx="4" fill="#7c7c82"/>
+  <rect x="112" y="294" width="124" height="8" rx="4" fill="#7c7c82"/>
+  <rect x="112" y="314" width="132" height="8" rx="4" fill="#7c7c82"/>
+  <rect x="112" y="368" width="146" height="34" rx="17" fill="#2a2a2d"/>
+  <!-- Highlighted Center Card -->
+  <rect x="303" y="164" width="194" height="268" rx="14" fill="#221914" stroke="#ff6900" stroke-width="2"/>
+  <rect x="346" y="182" width="108" height="20" rx="10" fill="#ff6900"/>
+  <rect x="327" y="220" width="90" height="24" rx="6" fill="#ffffff"/>
+  <rect x="327" y="268" width="146" height="8" rx="4" fill="#d1d1d6"/>
+  <rect x="327" y="288" width="130" height="8" rx="4" fill="#d1d1d6"/>
+  <rect x="327" y="308" width="138" height="8" rx="4" fill="#d1d1d6"/>
+  <rect x="327" y="328" width="114" height="8" rx="4" fill="#d1d1d6"/>
+  <rect x="327" y="374" width="146" height="36" rx="18" fill="#ff6900"/>
+  <!-- Right Card -->
+  <rect x="518" y="176" width="194" height="248" rx="14" fill="#1f1f1f" stroke="#2f2f33" stroke-width="1.5"/>
+  <rect x="542" y="202" width="84" height="10" rx="5" fill="#a1a1a6"/>
+  <rect x="542" y="226" width="92" height="24" rx="6" fill="#ffffff"/>
+  <rect x="542" y="274" width="140" height="8" rx="4" fill="#7c7c82"/>
+  <rect x="542" y="294" width="124" height="8" rx="4" fill="#7c7c82"/>
+  <rect x="542" y="314" width="132" height="8" rx="4" fill="#7c7c82"/>
+  <rect x="542" y="368" width="146" height="34" rx="17" fill="#2a2a2d"/>
+  <text x="720" y="454" text-anchor="end" font-family="Inter, sans-serif" font-size="11" fill="#6e6e73">TEMPLATE PREVIEW 04</text>
+</svg>
