@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pralay Halder — Web Developer and Electronics & Communication Engineering student building clean, modern, responsive websites."
+    />
+    <title>PRALAY | Web Developer Portfolio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Skip Link for Keyboard Accessibility -->
+    <a class="skip-link" href="#home">Skip to main content</a>
+
+    <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-container">
+        <a href="#home" class="brand-logo" aria-label="Pralay Home">
+          <span id="nav-brand-text">PRALAY</span><span class="brand-dot">.</span>
+        </a>
+
+        <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+            <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+            <li><a href="#about" class="nav-link" data-section="about">About Me</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact Me</a></li>
+          </ul>
+        </nav>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="hamburger-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==================== HERO SECTION ==================== -->
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-greeting" id="hero-greeting">Hi, I'm</p>
+            <p class="hero-name" id="hero-name">Pralay Halder</p>
+            <h1 class="hero-title" id="hero-role">Web Developer</h1>
+            <p class="hero-description" id="hero-bio">
+              Electronics &amp; Communication Engineering student crafting clean, responsive, and user-focused web experiences with HTML, CSS, and modern JavaScript.
+            </p>
+
+            <!-- Social Links -->
+            <div class="social-row" id="hero-socials" aria-label="Social Media Links"></div>
+
+            <!-- Action Buttons -->
+            <div class="hero-cta-group">
+              <a
+                href="assets/cv/Pralay-Halder-CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="hero-cv-btn"
+              >
+                <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                <span>View Resume</span>
+              </a>
+            </div>
+
+            <!-- Achievement Statistics -->
+            <div class="stats-bar" id="hero-stats" aria-label="Key Statistics"></div>
+          </div>
+
+          <!-- Hero Portrait -->
+          <div class="hero-visual">
+            <div class="hero-portrait-stage">
+              <div class="hero-glow-orb" aria-hidden="true"></div>
+              <div class="hero-portrait-ring">
+                <img
+                  id="hero-portrait-img"
+                  src="assets/images/hero-portrait.jpg"
+                  alt="Portrait of Pralay Halder"
+                  class="hero-portrait-img"
+                />
+              </div>
+              <div class="portrait-badge" aria-hidden="true">
+                <i class="fa-solid fa-code"></i>
+                <span>Frontend &amp; ECE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SERVICES SECTION ==================== -->
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 class="section-title">Services</h2>
+            <p class="section-subtitle">
+              Clean, responsive frontend development services built with HTML, CSS, and JavaScript.
+            </p>
+          </div>
+
+          <div class="services-grid" id="services-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT ME SECTION ==================== -->
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <!-- Left Portrait -->
+          <div class="about-visual reveal">
+            <div class="about-portrait-frame">
+              <div class="about-glow-backdrop" aria-hidden="true"></div>
+              <div class="about-portrait-card">
+                <img
+                  id="about-portrait-img"
+                  src="assets/images/about-portrait.jpg"
+                  alt="About portrait of Pralay Halder"
+                  class="about-portrait-img"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="about-content reveal">
+            <span class="section-eyebrow" id="about-subtitle">Who I Am</span>
+            <h2 class="section-title section-title-left" id="about-heading">About Me</h2>
+            <p class="about-bio" id="about-bio">
+I am an Electronics and Communication Engineering (ECE) student with a strong passion for frontend development, embedded systems, and modern technologies. I enjoy designing and building responsive, visually appealing, and user-friendly websites using HTML, CSS, and JavaScript. Alongside web development, I have hands-on experience working with Arduino and ESP32, building electronics and IoT-based projects that combine hardware and software. Currently, I am expanding my knowledge of full-stack web development while strengthening my programming and version control skills with Git and GitHub. I am passionate about exploring emerging technologies, solving real-world problems, and transforming creative ideas into innovative and practical digital solutions.
+            <div class="about-actions">
+              <a
+                href="assets/cv/Pralay-Halder-CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="about-cv-btn"
+              >
+                <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                <span>View Resume</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SKILLS SECTION ==================== -->
+      <section class="skills section" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-subtitle">
+              Core frontend, programming, and version-control technologies I practice with.
+            </p>
+          </div>
+
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== PROJECTS SECTION ==================== -->
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">
+              Featured web project built with HTML5, CSS3, and JavaScript.
+            </p>
+          </div>
+
+          <!-- Project Grid -->
+          <div class="projects-grid" id="projects-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== GITHUB CONTRIBUTIONS SECTION ==================== -->
+      <section class="contributions section" id="contributions">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Open Source Activity</span>
+            <h2 class="section-title">GitHub Contributions</h2>
+            <p class="section-subtitle">
+              Commit history, repository activity, and coding consistency on GitHub.
+            </p>
+          </div>
+
+          <div class="contrib-card reveal" id="github-contrib-card">
+            <div class="contrib-card-header">
+              <div class="contrib-profile">
+                <div class="contrib-avatar-icon" aria-hidden="true">
+                  <i class="fa-brands fa-github"></i>
+                </div>
+                <div>
+                  <h3 class="contrib-name" id="contrib-name">Pralay Halder</h3>
+                  <a
+                    href="https://github.com/pralay24"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contrib-handle"
+                    id="contrib-handle"
+                  >
+                    @pralay24
+                  </a>
+                </div>
+              </div>
+
+              <a
+                href="https://github.com/pralay24"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline contrib-profile-btn"
+                id="contrib-profile-link"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>View GitHub Profile</span>
+              </a>
+            </div>
+
+            <div class="contrib-stats-grid" id="contrib-stats">
+              <div class="contrib-stat-box">
+                <span class="contrib-stat-value" id="contrib-total-count">4</span>
+                <span class="contrib-stat-label">Contributions (Last Year)</span>
+              </div>
+              <div class="contrib-stat-box">
+                <span class="contrib-stat-value" id="contrib-repo-count">1</span>
+                <span class="contrib-stat-label">Public Repositories</span>
+              </div>
+              <div class="contrib-stat-box">
+                <span class="contrib-stat-value" id="contrib-active-days">2</span>
+                <span class="contrib-stat-label">Active Days</span>
+              </div>
+            </div>
+
+            <div class="contrib-graph-shell">
+              <div class="contrib-graph-scroll">
+                <div class="contrib-graph-layout">
+                  <div class="contrib-months" id="contrib-months" aria-hidden="true"></div>
+                  <div class="contrib-body">
+                    <div class="contrib-weekdays" aria-hidden="true">
+                      <span></span>
+                      <span>Mon</span>
+                      <span></span>
+                      <span>Wed</span>
+                      <span></span>
+                      <span>Fri</span>
+                      <span></span>
+                    </div>
+                    <div
+                      class="contrib-grid"
+                      id="contrib-grid"
+                      role="grid"
+                      aria-label="GitHub contribution calendar"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contrib-footer">
+              <span class="contrib-status" id="contrib-status">
+                Activity snapshot for @pralay24
+              </span>
+              <div class="contrib-legend" aria-label="Contribution intensity legend">
+                <span>Less</span>
+                <span class="contrib-cell" data-level="0" aria-hidden="true"></span>
+                <span class="contrib-cell" data-level="1" aria-hidden="true"></span>
+                <span class="contrib-cell" data-level="2" aria-hidden="true"></span>
+                <span class="contrib-cell" data-level="3" aria-hidden="true"></span>
+                <span class="contrib-cell" data-level="4" aria-hidden="true"></span>
+                <span>More</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT ME SECTION ==================== -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-subtitle">
+              Have a project idea, collaboration, or question? Send a message below.
+            </p>
+          </div>
+
+          <div class="contact-card reveal">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="fullName" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    class="form-control"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="error-fullName" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    class="form-control"
+                    placeholder="Project inquiry or message subject"
+                    required
+                  />
+                  <span class="field-error" id="error-subject" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    class="form-control"
+                    placeholder="+91 98765 43210"
+                    autocomplete="tel"
+                    required
+                  />
+                  <span class="field-error" id="error-phone" role="alert"></span>
+                </div>
+
+                <div class="form-group form-group-full">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    class="form-control form-textarea"
+                    placeholder="Tell me a little about your project or inquiry..."
+                    required
+                  ></textarea>
+                  <span class="field-error" id="error-message" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-footer">
+                <div class="form-status" id="form-status" aria-live="polite"></div>
+                <button type="submit" class="btn btn-primary submit-btn" id="contact-submit-btn">
+                  <span>Send Message</span>
+                  <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer" id="footer">
+      <div class="container footer-inner">
+        <a href="#home" class="brand-logo footer-logo" aria-label="Back to home">
+          <span id="footer-brand-text">PRALAY</span><span class="brand-dot">.</span>
+        </a>
+
+        <ul class="footer-nav" aria-label="Footer Navigation">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact Me</a></li>
+        </ul>
+
+        <div class="social-row footer-socials" id="footer-socials" aria-label="Footer Social Links"></div>
+
+        <div class="footer-bottom">
+          <p class="copyright-text" id="copyright-text">
+            &copy; <span id="copyright-year">2026</span> Pralay Halder. All rights reserved.
+          </p>
+          <a href="#home" class="footer-top-btn" aria-label="Back to top">
+            <span>Back to Top</span>
+            <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <button
+      type="button"
+      class="back-to-top-floating"
+      id="back-to-top-btn"
+      aria-label="Scroll back to top"
+    >
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Placeholder Project Preview Modal -->
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-dialog">
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close-btn"
+          aria-label="Close project preview"
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <div class="modal-image-wrap">
+          <img id="modal-image" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="modal-category" id="modal-category"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-description" id="modal-description"></p>
+          <div class="modal-tags" id="modal-tags"></div>
+          <p class="modal-notice" id="modal-notice"></p>
+          <div class="modal-actions" id="modal-actions"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Non-intrusive Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Portfolio Data & Main Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

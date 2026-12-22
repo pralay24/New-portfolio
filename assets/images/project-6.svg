@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="glow6" cx="30%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#ff6900" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ff6900" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#101010"/>
+  <rect width="800" height="500" fill="url(#glow6)"/>
+  <rect x="44" y="34" width="712" height="432" rx="16" fill="#171717" stroke="#2c2c2c" stroke-width="1.5"/>
+  <!-- Left Telemetry Gauge -->
+  <rect x="76" y="64" width="286" height="372" rx="14" fill="#1d1d1f" stroke="#2e2e32" stroke-width="1"/>
+  <rect x="100" y="88" width="120" height="10" rx="5" fill="#ffffff"/>
+  <circle cx="219" cy="216" r="78" fill="none" stroke="#2a2a2e" stroke-width="14"/>
+  <circle cx="219" cy="216" r="78" fill="none" stroke="#ff6900" stroke-width="14" stroke-dasharray="360 490" stroke-linecap="round" transform="rotate(-140 219 216)"/>
+  <rect x="179" y="204" width="80" height="22" rx="6" fill="#ffffff"/>
+  <rect x="194" y="234" width="50" height="8" rx="4" fill="#ff6900"/>
+  <rect x="100" y="334" width="110" height="72" rx="10" fill="#242427"/>
+  <rect x="116" y="352" width="44" height="8" rx="4" fill="#8e8e93"/>
+  <rect x="116" y="372" width="68" height="14" rx="4" fill="#ff6900"/>
+  <rect x="226" y="334" width="112" height="72" rx="10" fill="#242427"/>
+  <rect x="242" y="352" width="52" height="8" rx="4" fill="#8e8e93"/>
+  <rect x="242" y="372" width="62" height="14" rx="4" fill="#27c93f"/>
+  <!-- Right Signal Waveform -->
+  <rect x="384" y="64" width="338" height="214" rx="14" fill="#1d1d1f" stroke="#2e2e32" stroke-width="1"/>
+  <rect x="408" y="88" width="134" height="10" rx="5" fill="#ffffff"/>
+  <path d="M408 186 L434 186 L448 144 L464 226 L480 130 L496 218 L512 162 L528 198 L544 186 L584 186 L600 142 L616 224 L632 150 L648 198 L664 186 L698 186" fill="none" stroke="#ff6900" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom Node Cards -->
+  <rect x="384" y="296" width="160" height="140" rx="14" fill="#1d1d1f" stroke="#2e2e32" stroke-width="1"/>
+  <circle cx="412" cy="326" r="10" fill="#ff6900" fill-opacity="0.22"/>
+  <circle cx="412" cy="326" r="4" fill="#ff6900"/>
+  <rect x="404" y="354" width="96" height="10" rx="5" fill="#ffffff"/>
+  <rect x="404" y="376" width="116" height="8" rx="4" fill="#7c7c82"/>
+  <rect x="404" y="396" width="84" height="8" rx="4" fill="#7c7c82"/>
+  <rect x="562" y="296" width="160" height="140" rx="14" fill="#1d1d1f" stroke="#2e2e32" stroke-width="1"/>
+  <circle cx="590" cy="326" r="10" fill="#27c93f" fill-opacity="0.22"/>
+  <circle cx="590" cy="326" r="4" fill="#27c93f"/>
+  <rect x="582" y="354" width="96" height="10" rx="5" fill="#ffffff"/>
+  <rect x="582" y="376" width="116" height="8" rx="4" fill="#7c7c82"/>
+  <rect x="582" y="396" width="84" height="8" rx="4" fill="#7c7c82"/>
+  <text x="720" y="454" text-anchor="end" font-family="Inter, sans-serif" font-size="11" fill="#6e6e73">TEMPLATE PREVIEW 06</text>
+</svg>

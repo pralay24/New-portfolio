@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#101010"/>
+  <rect x="44" y="34" width="712" height="432" rx="16" fill="#171717" stroke="#2c2c2c" stroke-width="1.5"/>
+  <!-- Top App Bar -->
+  <rect x="74" y="60" width="140" height="14" rx="7" fill="#ffffff"/>
+  <rect x="560" y="56" width="80" height="24" rx="12" fill="#242426"/>
+  <rect x="650" y="56" width="76" height="24" rx="12" fill="#ff6900"/>
+  <!-- Kanban Columns -->
+  <rect x="74" y="106" width="204" height="332" rx="12" fill="#1c1c1e" stroke="#2b2b2e" stroke-width="1"/>
+  <circle cx="96" cy="130" r="5" fill="#8e8e93"/>
+  <rect x="110" y="126" width="66" height="8" rx="4" fill="#d1d1d6"/>
+  <rect x="90" y="152" width="172" height="74" rx="10" fill="#242427"/>
+  <rect x="104" y="166" width="46" height="12" rx="6" fill="#ff6900" fill-opacity="0.22"/>
+  <rect x="104" y="188" width="128" height="8" rx="4" fill="#ffffff"/>
+  <rect x="104" y="204" width="94" height="6" rx="3" fill="#8e8e93"/>
+  <rect x="90" y="238" width="172" height="74" rx="10" fill="#242427"/>
+  <rect x="104" y="252" width="54" height="12" rx="6" fill="#32d74b" fill-opacity="0.22"/>
+  <rect x="104" y="274" width="136" height="8" rx="4" fill="#ffffff"/>
+  <rect x="104" y="290" width="88" height="6" rx="3" fill="#8e8e93"/>
+  <!-- Column 2 -->
+  <rect x="298" y="106" width="204" height="332" rx="12" fill="#1c1c1e" stroke="#ff6900" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="320" cy="130" r="5" fill="#ff6900"/>
+  <rect x="334" y="126" width="84" height="8" rx="4" fill="#ff6900"/>
+  <rect x="314" y="152" width="172" height="84" rx="10" fill="#26201c" stroke="#ff6900" stroke-opacity="0.35" stroke-width="1"/>
+  <rect x="328" y="168" width="58" height="12" rx="6" fill="#ff6900"/>
+  <rect x="328" y="190" width="134" height="8" rx="4" fill="#ffffff"/>
+  <rect x="328" y="206" width="102" height="6" rx="3" fill="#a1a1a6"/>
+  <rect x="314" y="248" width="172" height="74" rx="10" fill="#242427"/>
+  <rect x="328" y="264" width="48" height="12" rx="6" fill="#ff6900" fill-opacity="0.22"/>
+  <rect x="328" y="286" width="120" height="8" rx="4" fill="#ffffff"/>
+  <rect x="328" y="302" width="86" height="6" rx="3" fill="#8e8e93"/>
+  <!-- Column 3 -->
+  <rect x="522" y="106" width="204" height="332" rx="12" fill="#1c1c1e" stroke="#2b2b2e" stroke-width="1"/>
+  <circle cx="544" cy="130" r="5" fill="#27c93f"/>
+  <rect x="558" y="126" width="70" height="8" rx="4" fill="#d1d1d6"/>
+  <rect x="538" y="152" width="172" height="74" rx="10" fill="#242427"/>
+  <rect x="552" y="166" width="50" height="12" rx="6" fill="#27c93f" fill-opacity="0.22"/>
+  <rect x="552" y="188" width="132" height="8" rx="4" fill="#ffffff"/>
+  <rect x="552" y="204" width="90" height="6" rx="3" fill="#8e8e93"/>
+  <text x="720" y="454" text-anchor="end" font-family="Inter, sans-serif" font-size="11" fill="#6e6e73">TEMPLATE PREVIEW 05</text>
+</svg>
