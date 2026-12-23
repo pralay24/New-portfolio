@@ -24,10 +24,9 @@ window.PORTFOLIO_DATA = {
     aboutPortraitAlt: "About portrait of Pralay Halder",
 
     // About Me section text
-    aboutHeading: "About Me",
-    aboutSubtitle: "Designing clean interfaces while engineering reliable code",
+    aboutHeading: "A little about me",
     aboutBio:
-      "I'm an Electronics and Communication Engineering student currently learning frontend development and exploring full-stack web development. I enjoy building modern, responsive, and user-friendly websites using HTML, CSS, and JavaScript. I'm also improving my skills in Git and GitHub while working on real-world projects.",
+      "I'm an Electronics and Communication Engineering student who likes building for the web. I started with HTML, CSS and JavaScript, and I care most about layouts that feel right on every screen. Alongside that I work with Arduino and ESP32 boards, so I enjoy projects where hardware and software meet. Right now I'm learning full-stack development and getting more comfortable with Git and GitHub.",
 
     // Replace assets/cv/Pralay-Halder-CV.pdf with your own resume PDF (opens in a new tab)
     cvFilePath: "assets/cv/Pralay-Halder-CV.pdf",
@@ -37,11 +36,11 @@ window.PORTFOLIO_DATA = {
     copyrightOwner: "Pralay Halder",
   },
 
-  // 2. Hero Achievement Statistics (Placeholder milestones — update anytime)
+  // 2. Hero "right now" list (plain facts, no made-up numbers)
   stats: [
-    { value: "1+ Yr", label: "Experience" },
-    { value: "06+", label: "Projects Completed" },
-    { value: "03+", label: "Happy Clients" },
+    { label: "Studying", value: "Electronics & Communication Engineering" },
+    { label: "Building", value: "Expense Tracker, live on Vercel" },
+    { label: "Learning", value: "Full-stack development" },
   ],
 
   // 3. Social Media Links
@@ -74,31 +73,50 @@ window.PORTFOLIO_DATA = {
     },
   ],
 
-  // 4. Services Offered (4 cards in a 2x2 grid on desktop/tablet)
+  // 4. Services Offered (6 cards: 3 columns desktop, 2 tablet, 1 mobile)
   services: [
     {
-      title: "Frontend Development",
+      title: "Frontend Web Development",
       iconClass: "fa-solid fa-laptop-code",
       description:
-        "Building clean, structured websites with semantic HTML5, modern CSS3, and interactive JavaScript.",
+        "Clean, semantic, maintainable interfaces built with HTML5, modern CSS, and JavaScript.",
+      tags: ["HTML5", "CSS3", "Semantic UI"],
     },
     {
       title: "Responsive Web Design",
-      iconClass: "fa-solid fa-display",
+      iconClass: "fa-solid fa-mobile-screen-button",
       description:
-        "Creating layouts that adapt smoothly across desktops, tablets, and mobile screens without clutter.",
+        "Layouts that adapt gracefully across desktops, tablets, and phones without clutter.",
+      tags: ["Mobile-first", "Flexbox", "Grid"],
     },
     {
-      title: "Landing Page Development",
+      title: "JavaScript Development",
+      iconClass: "fa-brands fa-js",
+      description:
+        "Interactive features, dynamic content, and smooth behavior written in clean vanilla JavaScript.",
+      tags: ["ES6+", "DOM", "Interactivity"],
+    },
+    {
+      title: "UI/UX Design",
+      iconClass: "fa-solid fa-pen-ruler",
+      description:
+        "Thoughtful visual hierarchy, typography, and spacing that make interfaces feel clear and polished.",
+      tags: ["Layout", "Typography", "Usability"],
+    },
+    {
+      title: "Website Optimization",
+      iconClass: "fa-solid fa-gauge-high",
+      description:
+        "Faster load times, tidier code, and better accessibility for a smoother experience.",
+      tags: ["Speed", "A11y", "SEO"],
+    },
+    {
+      title: "Full-Stack Development",
       iconClass: "fa-solid fa-layer-group",
       description:
-        "Designing focused, fast-loading single-page websites with clear sections and smooth visual flow.",
-    },
-    {
-      title: "Website Customization",
-      iconClass: "fa-solid fa-sliders",
-      description:
-        "Updating existing pages, refining colors and typography, fixing layout bugs, and refreshing content.",
+        "Extending my frontend foundation with server-side logic, databases, and APIs.",
+      tags: ["Backend", "Databases", "APIs"],
+      learning: true,
     },
   ],
 

@@ -17,8 +17,6 @@
   }
 
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const RING_RADIUS = 56;
-  const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
 
   /* -------------------- HELPERS -------------------- */
   function escapeHTML(str) {
@@ -138,8 +136,8 @@
       .map(
         (stat) => `
       <div class="stat-item">
-        <span class="stat-value">${escapeHTML(stat.value)}</span>
-        <span class="stat-label">${escapeHTML(stat.label)}</span>
+        <dt class="stat-label">${escapeHTML(stat.label)}</dt>
+        <dd class="stat-value">${escapeHTML(stat.value)}</dd>
       </div>`
       )
       .join("");
@@ -153,97 +151,60 @@
     grid.innerHTML = data.services
       .map(
         (service, index) => `
-      <article class="service-card reveal" style="transition-delay: ${index * 60}ms">
-        <div class="service-icon-wrap" aria-hidden="true">
-          <i class="${escapeHTML(service.iconClass)}"></i>
-        </div>
-        <h3 class="service-title">${escapeHTML(service.title)}</h3>
-        <p class="service-description">${escapeHTML(service.description)}</p>
-      </article>`
+      <li class="service-item reveal">
+        <article class="service-card">
+          <span class="service-index" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
+          <div class="service-main">
+            <h3 class="service-title">
+              <i class="${escapeHTML(service.iconClass)}" aria-hidden="true"></i>
+              <span>${escapeHTML(service.title)}</span>
+              ${service.learning ? '<span class="service-badge">Currently learning</span>' : ""}
+            </h3>
+            <p class="service-description">${escapeHTML(service.description)}</p>
+          </div>
+          <ul class="service-tags" aria-label="Key topics">
+            ${(service.tags || []).map((tag) => `<li>${escapeHTML(tag)}</li>`).join("")}
+          </ul>
+        </article>
+      </li>`
       )
       .join("");
   }
 
   /* -------------------- 5. RENDER SKILLS & ANIMATE RINGS -------------------- */
+  function skillLevel(value) {
+    if (value >= 85) return "Confident";
+    if (value >= 60) return "Comfortable";
+    return "Learning";
+  }
+
   function renderSkills() {
     const grid = document.getElementById("skills-grid");
     if (!grid || !Array.isArray(data.skills)) return;
 
     grid.innerHTML = data.skills
-      .map((skill, index) => {
-        const clamped = Math.max(0, Math.min(100, Number(skill.percentage) || 0));
-        const targetOffset = RING_CIRCUMFERENCE * (1 - clamped / 100);
-        const initialOffset = prefersReducedMotion ? targetOffset : RING_CIRCUMFERENCE;
-        const initialText = prefersReducedMotion ? `${clamped}%` : "0%";
-
+      .map((skill) => {
+        const value = Math.max(0, Math.min(100, Number(skill.percentage) || 0));
         return `
-      <article class="skill-card reveal" data-skill-target="${clamped}" style="transition-delay: ${
-          index * 70
-        }ms">
-        <div class="skill-ring-wrap">
-          <svg class="skill-ring-svg" viewBox="0 0 140 140" aria-hidden="true">
-            <circle class="skill-ring-track" cx="70" cy="70" r="${RING_RADIUS}" />
-            <circle
-              class="skill-ring-progress"
-              cx="70"
-              cy="70"
-              r="${RING_RADIUS}"
-              stroke-dasharray="${RING_CIRCUMFERENCE.toFixed(2)}"
-              stroke-dashoffset="${initialOffset.toFixed(2)}"
-              data-target-offset="${targetOffset.toFixed(2)}"
-            />
-          </svg>
-          <div class="skill-ring-center">
-            <i class="skill-icon ${escapeHTML(skill.iconClass)}" aria-hidden="true"></i>
-            <span class="skill-percent" aria-label="${escapeHTML(skill.name)} proficiency ${clamped} percent">${initialText}</span>
-          </div>
-        </div>
-        <h3 class="skill-name">${escapeHTML(skill.name)}</h3>
-      </article>`;
+      <li class="skill-row reveal" data-skill-target="${value}">
+        <i class="skill-icon ${escapeHTML(skill.iconClass)}" aria-hidden="true"></i>
+        <span class="skill-name">${escapeHTML(skill.name)}</span>
+        <span class="skill-level">${skillLevel(value)}</span>
+        <span class="skill-track" aria-hidden="true"><span class="skill-fill"></span></span>
+      </li>`;
       })
       .join("");
   }
 
-  function animateSkillCard(card) {
-    if (card.dataset.animated === "true") return;
-    card.dataset.animated = "true";
-
-    const target = Number(card.dataset.skillTarget) || 0;
-    const progressEl = card.querySelector(".skill-ring-progress");
-    const percentEl = card.querySelector(".skill-percent");
-
-    if (!progressEl || !percentEl) return;
-
-    const targetOffset = progressEl.dataset.targetOffset;
-    if (prefersReducedMotion) {
-      progressEl.style.strokeDashoffset = targetOffset;
-      percentEl.textContent = `${target}%`;
-      return;
-    }
-
-    requestAnimationFrame(() => {
-      progressEl.style.strokeDashoffset = targetOffset;
-    });
-
-    const duration = 1100;
-    const startTime = performance.now();
-
-    function step(now) {
-      const elapsed = Math.min((now - startTime) / duration, 1);
-      const eased = 1 - Math.pow(1 - elapsed, 3);
-      percentEl.textContent = `${Math.round(eased * target)}%`;
-      if (elapsed < 1) {
-        requestAnimationFrame(step);
-      } else {
-        percentEl.textContent = `${target}%`;
-      }
-    }
-
-    requestAnimationFrame(step);
+  function animateSkillCard(row) {
+    if (row.dataset.animated === "true") return;
+    row.dataset.animated = "true";
+    const fill = row.querySelector(".skill-fill");
+    if (fill) fill.style.transform = `scaleX(${(Number(row.dataset.skillTarget) || 0) / 100})`;
   }
 
   function initSkillObserver() {
-    const cards = document.querySelectorAll(".skill-card");
+    const cards = document.querySelectorAll(".skill-row");
     if (!cards.length) return;
 
     if (!("IntersectionObserver" in window)) {
@@ -462,6 +423,11 @@
           </div>
           <h3 class="project-title">${escapeHTML(project.title)}</h3>
           <p class="project-description">${escapeHTML(project.description)}</p>
+          ${
+            Array.isArray(project.techStack) && project.techStack.length
+              ? `<p class="project-stack">${project.techStack.map(escapeHTML).join(" · ")}</p>`
+              : ""
+          }
           <div class="project-footer-actions">
             <button type="button" class="project-btn project-btn-primary" data-action="view">
               <i class="fa-solid ${hasLive ? "fa-arrow-up-right-from-square" : "fa-eye"}" aria-hidden="true"></i>

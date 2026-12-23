@@ -45,8 +45,8 @@
         <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
           <ul class="nav-list">
             <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
-            <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
             <li><a href="#about" class="nav-link" data-section="about">About Me</a></li>
+            <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
             <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
             <li><a href="#contact" class="nav-link" data-section="contact">Contact Me</a></li>
           </ul>
@@ -73,8 +73,8 @@
         <div class="container hero-grid">
           <div class="hero-content">
             <p class="hero-greeting" id="hero-greeting">Hi, I'm</p>
-            <p class="hero-name" id="hero-name">Pralay Halder</p>
-            <h1 class="hero-title" id="hero-role">Web Developer</h1>
+            <h1 class="hero-name" id="hero-name">Pralay Halder</h1>
+            <p class="hero-title" id="hero-role">Web Developer</p>
             <p class="hero-description" id="hero-bio">
               Electronics &amp; Communication Engineering student crafting clean, responsive, and user-focused web experiences with HTML, CSS, and modern JavaScript.
             </p>
@@ -97,13 +97,12 @@
             </div>
 
             <!-- Achievement Statistics -->
-            <div class="stats-bar" id="hero-stats" aria-label="Key Statistics"></div>
+            <dl class="stats-bar" id="hero-stats" aria-label="Right now"></dl>
           </div>
 
           <!-- Hero Portrait -->
           <div class="hero-visual">
             <div class="hero-portrait-stage">
-              <div class="hero-glow-orb" aria-hidden="true"></div>
               <div class="hero-portrait-ring">
                 <img
                   id="hero-portrait-img"
@@ -112,26 +111,9 @@
                   class="hero-portrait-img"
                 />
               </div>
-              <div class="portrait-badge" aria-hidden="true">
-                <i class="fa-solid fa-code"></i>
-                <span>Frontend &amp; ECE</span>
-              </div>
+              <p class="portrait-caption" aria-hidden="true">Frontend &amp; ECE</p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <!-- ==================== SERVICES SECTION ==================== -->
-      <section class="services section" id="services">
-        <div class="container">
-          <div class="section-header reveal">
-            <h2 class="section-title">Services</h2>
-            <p class="section-subtitle">
-              Clean, responsive frontend development services built with HTML, CSS, and JavaScript.
-            </p>
-          </div>
-
-          <div class="services-grid" id="services-grid"></div>
         </div>
       </section>
 
@@ -141,7 +123,6 @@
           <!-- Left Portrait -->
           <div class="about-visual reveal">
             <div class="about-portrait-frame">
-              <div class="about-glow-backdrop" aria-hidden="true"></div>
               <div class="about-portrait-card">
                 <img
                   id="about-portrait-img"
@@ -155,10 +136,11 @@
 
           <!-- Right Content -->
           <div class="about-content reveal">
-            <span class="section-eyebrow" id="about-subtitle">Who I Am</span>
+            <span class="section-eyebrow"><b>01</b> About</span>
             <h2 class="section-title section-title-left" id="about-heading">About Me</h2>
             <p class="about-bio" id="about-bio">
-I am an Electronics and Communication Engineering (ECE) student with a strong passion for frontend development, embedded systems, and modern technologies. I enjoy designing and building responsive, visually appealing, and user-friendly websites using HTML, CSS, and JavaScript. Alongside web development, I have hands-on experience working with Arduino and ESP32, building electronics and IoT-based projects that combine hardware and software. Currently, I am expanding my knowledge of full-stack web development while strengthening my programming and version control skills with Git and GitHub. I am passionate about exploring emerging technologies, solving real-world problems, and transforming creative ideas into innovative and practical digital solutions.
+              I'm an Electronics and Communication Engineering student who likes building for the web. I started with HTML, CSS and JavaScript, and I care most about layouts that feel right on every screen. Alongside that I work with Arduino and ESP32 boards, so I enjoy projects where hardware and software meet. Right now I'm learning full-stack development and getting more comfortable with Git and GitHub.
+            </p>
             <div class="about-actions">
               <a
                 href="assets/cv/Pralay-Halder-CV.pdf"
@@ -179,13 +161,29 @@ I am an Electronics and Communication Engineering (ECE) student with a strong pa
       <section class="skills section" id="skills">
         <div class="container">
           <div class="section-header reveal">
-            <h2 class="section-title">Skills</h2>
+            <span class="section-eyebrow"><b>02</b> Skills</span>
+            <h2 class="section-title">What I work with</h2>
             <p class="section-subtitle">
-              Core frontend, programming, and version-control technologies I practice with.
+              The tools I use most, and where I honestly stand with each one.
             </p>
           </div>
 
-          <div class="skills-grid" id="skills-grid"></div>
+          <ul class="skills-grid" id="skills-grid" role="list"></ul>
+        </div>
+      </section>
+
+      <!-- ==================== SERVICES SECTION ==================== -->
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow"><b>03</b> Services</span>
+            <h2 class="section-title">How I can help</h2>
+            <p class="section-subtitle">
+              Websites built carefully, from the first layout to the last small fix.
+            </p>
+          </div>
+
+          <ul class="services-grid" id="services-grid" role="list"></ul>
         </div>
       </section>
 
@@ -193,9 +191,10 @@ I am an Electronics and Communication Engineering (ECE) student with a strong pa
       <section class="projects section" id="projects">
         <div class="container">
           <div class="section-header reveal">
-            <h2 class="section-title">Projects</h2>
+            <span class="section-eyebrow"><b>04</b> Projects</span>
+            <h2 class="section-title">Things I've built</h2>
             <p class="section-subtitle">
-              Featured web project built with HTML5, CSS3, and JavaScript.
+              More on the way. This is the one I'm proudest of so far.
             </p>
           </div>
 
@@ -208,10 +207,10 @@ I am an Electronics and Communication Engineering (ECE) student with a strong pa
       <section class="contributions section" id="contributions">
         <div class="container">
           <div class="section-header reveal">
-            <span class="section-eyebrow">Open Source Activity</span>
-            <h2 class="section-title">GitHub Contributions</h2>
+            <span class="section-eyebrow"><b>05</b> GitHub</span>
+            <h2 class="section-title">Activity on GitHub</h2>
             <p class="section-subtitle">
-              Commit history, repository activity, and coding consistency on GitHub.
+              A live look at how often I commit.
             </p>
           </div>
 
@@ -307,11 +306,12 @@ I am an Electronics and Communication Engineering (ECE) student with a strong pa
 
       <!-- ==================== CONTACT ME SECTION ==================== -->
       <section class="contact section" id="contact">
-        <div class="container">
+        <div class="container contact-layout">
           <div class="section-header reveal">
-            <h2 class="section-title">Contact Me</h2>
+            <span class="section-eyebrow"><b>06</b> Contact</span>
+            <h2 class="section-title">Say hello</h2>
             <p class="section-subtitle">
-              Have a project idea, collaboration, or question? Send a message below.
+              Have a project in mind, a question, or just want to talk about the web? Write to me here and I'll get back to you.
             </p>
           </div>
 
@@ -409,8 +409,8 @@ I am an Electronics and Communication Engineering (ECE) student with a strong pa
 
         <ul class="footer-nav" aria-label="Footer Navigation">
           <li><a href="#home">Home</a></li>
-          <li><a href="#services">Services</a></li>
           <li><a href="#about">About Me</a></li>
+          <li><a href="#services">Services</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact Me</a></li>
         </ul>
