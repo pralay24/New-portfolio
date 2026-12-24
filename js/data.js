@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
     fullName: "Pralay Halder",
     roleTitle: "Web Developer",
     heroBio:
-      "Electronics & Communication Engineering student crafting clean, responsive, and user-focused web experiences with HTML, CSS, and modern JavaScript.",
+      "Electronics & Communication Engineering student exploring the world of frontend development. Currently learning frontend technologies, strengthening my development skills, and building hands-on projects. Passionate about creating clean, responsive, and user-friendly web experiences while continuously growing as a developer.",
 
     // Replace these image paths when adding your own photos to assets/images/
     heroPortrait: "assets/images/hero-portrait.jpg",
